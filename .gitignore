@@ -1,0 +1,25 @@
+# Arduino secrets
+arduino_secrets.h
+
+# Environment / secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Arduino build files
+*.bin
+*.elf
+*.hex
+
+# Logs
+*.log
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
