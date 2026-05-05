@@ -1,0 +1,3 @@
+#define SECRET_DEVICE_KEY "KKsV9L8Eiu1Wre?tvAoSNJ?f3"
+#define SECRET_OPTIONAL_PASS "12312312345"
+#define SECRET_SSID "Burak iPhone"
