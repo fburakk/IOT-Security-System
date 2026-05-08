@@ -170,8 +170,4 @@ So the device is fully usable as a standalone alarm even if Wi-Fi or the cloud i
 
 ## 8. Evidence
 
-> _Screenshots and demo video to be added by the author._
-
-- Dashboard screenshot(s): _TBA_
-- Device / wiring photo: _TBA_
-- Short demo video link: _TBA_
+> <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/73a3c522-b591-4330-8f94-aa94e0ce246a" />
